@@ -1,0 +1,5 @@
+{
+  "name": "LyricBot - AI Lyricist",
+  "description": "A high-end songwriting companion that generates creative song lyrics across various genres and moods using the Gemini API. Perfect for musicians and hobbyists seeking lyrical inspiration.",
+  "requestFramePermissions": []
+}
