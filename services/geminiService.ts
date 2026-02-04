@@ -3,7 +3,7 @@ import { GoogleGenAI, Type } from "@google/genai";
 import { LyricRequest, LyricResponse } from "../types";
 
 export const generateLyrics = async (params: LyricRequest, uiLanguage: 'ko' | 'en'): Promise<LyricResponse> => {
-  const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+  const ai = new GoogleGenerativeAI(import.meta.env.VITE_GEMINI_API_KEY);
   
   const languageInstruction = (() => {
     switch (params.language) {
