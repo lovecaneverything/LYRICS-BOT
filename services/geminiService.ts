@@ -19,6 +19,7 @@ export const generateLyrics = async (params: LyricRequest, uiLanguage: 'ko' | 'e
         return `Use ${params.language} as the primary language for the lyrics.`;
     }
   })();
+// Force update for Vercel deployment
 
   const outputLanguage = uiLanguage === 'ko' ? 'Korean' : 'English';
 
